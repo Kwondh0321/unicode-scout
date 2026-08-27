@@ -1,0 +1,2 @@
+[console_scripts]
+unicode-scout = unicode_scout:main
