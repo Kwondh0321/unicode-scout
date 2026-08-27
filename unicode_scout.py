@@ -1,4 +1,4 @@
-"""Inspect Unicode code points, names, categories, and combining classes."""
+"""유니코드 코드 포인트·이름·범주·결합 클래스를 조회. / Inspect Unicode code points, names, categories, and combining classes."""
 
 import argparse
 import json
