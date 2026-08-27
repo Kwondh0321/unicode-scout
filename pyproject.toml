@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "unicode-scout"
 version = "0.1.0"
-description = "Inspect Unicode code points, names, categories, and combining classes"
+description = "유니코드 코드 포인트·이름·범주·결합 클래스를 조회"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -25,3 +25,7 @@ unicode-scout = "unicode_scout:main"
 
 [tool.setuptools]
 py-modules = ["unicode_scout"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/unicode-scout"
+Issues = "https://github.com/Kwondh0321/unicode-scout/issues"
